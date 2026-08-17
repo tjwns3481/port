@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Static export so Cloudflare Pages can host roomy.page from /out.
+  output: "export",
+  images: { unoptimized: true },
 };
 
 export default nextConfig;
